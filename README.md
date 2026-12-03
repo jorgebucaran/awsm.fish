@@ -55,6 +55,8 @@ Welcome to the ultimate treasure trove of handpicked plugins, prompts, and other
 - [Base16 Fish](https://github.com/FabioAntunes/base16-fish-shell) - A pure Fish solution to change your shell's default ANSI colors
 - [Web Search](https://github.com/Veirt/web-search.fish) - A plugin to search the web from Fish. Inspired by [`oh-my-zsh/web-search`](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/web-search)
 
+- [SocialMediaScraper](https://github.com/shisan12323/socialmediascraper.fish) - Offline social-data catalog search, parameter inspection and JSON request preview (Linux x64, Node >=20)
+
 ## Docker
 
 - [Alpine Image](https://hub.docker.com/r/purefish/docker-fish)
