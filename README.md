@@ -10,6 +10,7 @@ Welcome to the ultimate treasure trove of handpicked plugins, prompts, and other
 - [Community Resources](#community-resources)
 - [Prompts](#prompts)
 - [Plugins](#plugins)
+- [Tools](#tools)
 - [Docker](#docker)
 
 ## Official Resources
@@ -53,6 +54,8 @@ Welcome to the ultimate treasure trove of handpicked plugins, prompts, and other
 - [Abbreviation Tips](https://github.com/Gazorby/fish-abbreviation-tips) - Remembering abbreviations by displaying tips when you can use them
 - [Base16 Fish](https://github.com/FabioAntunes/base16-fish-shell) - A pure Fish solution to change your shell's default ANSI colors
 - [Web Search](https://github.com/Veirt/web-search.fish) - A plugin to search the web from Fish. Inspired by [`oh-my-zsh/web-search`](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/web-search)
+
+## Tools
 
 - [fish-lsp](https://github.com/ndonfris/fish-lsp) - Language Server Protocol implementation for the fish shell language
 
